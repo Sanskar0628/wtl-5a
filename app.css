@@ -1,0 +1,7 @@
+/* Keep it simple and student-friendly */
+body { font-family: Arial, sans-serif; }
+.hide { display: none; }
+
+/* Small tweak so content looks neat */
+.ui-content p { margin-top: 0.5rem; }
+#infoBox { padding: 10px; border: 1px solid #102fc9; border-radius: 6px; }
